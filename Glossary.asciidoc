@@ -17,3 +17,7 @@ Sprites of bosses are combined by stitching more than just 4 tiles together.
 A Spritemap is a set of sprites.
 ALttP roms store multiple sprites in one spritemap, because they usually get loaded at once and can be packed and then compressed more efficiently this way.
 
+[.Maven]
+== Maven
+
+See link:https://github.com/alttpj/MemeforceHunt/wiki/Introduction-to-Maven-and-Building-MemeforceHunt[Introduction to Maven].
