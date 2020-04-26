@@ -2,6 +2,6 @@
 ! Title !! Image !! Represents !! Palette Color
 |-
 ! Benana
-! <img src="https://raw.githubusercontent.com/bmhm/MemeforceHunt/master/common/value/src/main/resources/previews/benana.png" />
+! <img src="https://raw.githubusercontent.com/bmhm/MemeforceHunt/master/common/sprites/src/main/resources/previews/benana.png" />
 | ajneb174 || Green
 |}
