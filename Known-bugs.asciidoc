@@ -1,0 +1,5 @@
+== Overwritten Silver arrow sprites
+
+At the moment, the whole link:Glossary#Spritemap[spritemap] is being patched. The spritemap consists of not only the 4 tiles belonging to the triforce replacement sprite, but it also includes the sprites for the sword upgrades, the silver arrows and others.
+
+As such, after using this tool, the silver arrows will display with their legacy "AG" sprite.
