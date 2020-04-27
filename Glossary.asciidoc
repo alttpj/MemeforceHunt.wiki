@@ -1,23 +1,35 @@
+
+== Gaming
+
 [.Tile]
-== Tile
+=== Tile
 
 A *tile* is the smalles unit to store graphics.
 It is a 8px by 8px sequence of bytes, which is packed by a SNES specific packing algorithm.
 
 [.Sprite]
-== Sprite
+=== Sprite
 
 In ALttP, a *Sprite* is what the user sees on the screen. 
 It consists of (usually, but not restricted to) 4 tiles, thus enabling 16px by 16px sprites.
 Sprites of bosses are combined by stitching more than just 4 tiles together.
 
 [.Spritemap]
-== Spritemap
+=== Spritemap
 
 A Spritemap is a set of sprites.
 ALttP roms store multiple sprites in one spritemap, because they usually get loaded at once and can be packed and then compressed more efficiently this way.
 
-[.Maven]
-== Maven
+[.Palette]
+=== Palette
+A *palette* is a set of available colours for a given sprite. 
+For Memeforce Hunt, any given sprite can only have 8 specific colours from a single link:Palettes[Palette]. 
+That said, creating a rainbow will not be possible.
 
+== Development and Build
+
+[.Maven]
+=== Maven
+
+Maven is a verstile build- and dependency management software for Java applications.
 See link:https://github.com/alttpj/MemeforceHunt/wiki/Introduction-to-Maven-and-Building-MemeforceHunt[Introduction to Maven].
