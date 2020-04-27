@@ -1,0 +1,12 @@
+For more information about the available colour in each palette, see link:Palettes[Palettes]
+
+.Table Title
+|===
+|*Title* | *Represents* | *author* | *Palette name*
+
+|Benana
+|image::https://raw.githubusercontent.com/bmhm/MemeforceHunt/master/common/sprites/src/main/resources/previews/benana.png[benana]
+|ajneb174
+|Green
+
+|===
