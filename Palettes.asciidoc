@@ -1,0 +1,68 @@
+There are three palettes the overworld/chest items can have.
+
+== General Information
+
+The very first colour in each palette is the transparent marker: (0,0,0) black
+The listed colours are 16bit-RGB as opposed to SNES's 15bit BGR(?) values.
+
+== Green Palette
+
+.Green Palette
+|===
+|Colour name | Red value | Green value | Blue value
+
+|White
+|248
+|248
+|248
+
+|Red
+|200
+|48
+|24
+
+|Dark Green
+|72
+|144
+|48
+
+|Light Green
+|152
+|208
+|112
+
+|Black
+|40
+|40
+|40
+
+|Light Yellow
+|248
+|208
+|55
+
+|Dark Yellow
+|184
+|136
+|32
+|===
+
+== Blue Palette
+
+White - 248,248,248
+Pink - 248, 128, 176
+Dark Blue - 80, 104, 168
+Light Blue - 144,168,232
+Black - 40,40,40
+Light Gold - 248,176,80
+Dark Gold-brown - 184,96,40
+
+== Red palette
+
+White - 248,248,248
+Orange-brown - 200,88,48
+Dark Red - 176,40,40
+Light Red - 224,112,112
+Black - 40,40,40
+Light Silver - 184,184,200
+Dark Silver- 120,120,136
