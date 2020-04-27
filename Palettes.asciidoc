@@ -93,7 +93,7 @@ For more information on the SNES palette encoding, see link:https://wiki.superfa
 
 == Red palette
 
-.Blue Palette
+.Red Palette
 |===
 |Colour name | Red value | Green value | Blue value
 
