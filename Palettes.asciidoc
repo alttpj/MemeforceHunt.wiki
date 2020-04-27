@@ -2,135 +2,75 @@ There are three palettes the overworld/chest items can have.
 
 == General Information
 
-The very first colour in each palette is the transparent marker: (0,0,0) black
+The very first colour in each palette is the transparent marker: rgb(0,0,0) black
 The listed colours are 16bit-RGB as opposed to SNES's 15bit BGR values.
 For more information on the SNES palette encoding, see link:https://wiki.superfamicom.org/palettes[wiki.superfamicom.org/palettes]
 
-== Green Palette
+Due to the very nature of 15bit BGR colours, there are some rounding errors. The Super Nintendo was therefore not able to show bright white rgb(255, 255, 255) or dark black rgb(0, 0, 0).
+
+== Available Palettes
+
+=== Overview
+
+.ALttP Item Palette Overview
+[#overview]
+[caption="Figure 1: "]
+image::https://user-images.githubusercontent.com/1413391/80361013-82362780-8880-11ea-9f8e-fd04f269062e.png[ALttP Item Palettes Overview]
+
+Please note that all the item palette names are chosen arbitrary and have no special meaning.
+It is just a reference name.
+The actual colour palettes contain different colours and have almost-intersections with colours.
+
+=== Green Palette
+
+image::https://user-images.githubusercontent.com/1413391/80360915-5f0b7800-8880-11ea-88da-3350c7323f46.png[]
 
 .Green Palette
 |===
 |Colour name | Red value | Green value | Blue value
-
-|White
-|248
-|248
-|248
-
-|Red
-|200
-|48
-|24
-
-|Dark Green
-|72
-|144
-|48
-
-|Light Green
-|152
-|208
-|112
-
-|Black
-|40
-|40
-|40
-
-|Light Yellow
-|248
-|208
-|55
-
-|Dark Yellow
-|184
-|136
-|32
+|Transparent|0|0|0
+|White |248 |248 |248
+|Red |200 |48 |24
+|Dark Green |72 |144 |48
+|Light Green |152 |208 |112
+|Black |40 |40 |40 
+|Light Yellow |248 |208 |55
+|Dark Yellow |184 |136 |32
 |===
 
-== Blue Palette
+=== Blue Palette
+
+image::https://user-images.githubusercontent.com/1413391/80360913-5e72e180-8880-11ea-935f-fa97933b6b29.png[]
 
 .Blue Palette
 |===
 |Colour name | Red value | Green value | Blue value
-
-|White
-|248
-|248
-|248
-
-|Pink
-|248
-|128
-|176
-
-|Dark Blue
-|80
-|104
-|168
-
-|Light Blue
-|144
-|168
-|232
-
-|Black
-|40
-|40
-|40
-
-|Light Gold
-|248
-|176
-|80
-
-|Dark Gold-brown
-|184
-|96
-|40
+|Transparent|0|0|0
+|White|248|248|248
+|Pink|248|128|176
+|Dark Blue|80|104|168
+|Light Blue|144|168|232
+|Black|40|40|40
+|Light Gold|248|176|80
+|Dark Gold-brown|184|96|40
 |===
 
 
-== Red palette
+=== Red palette
+
+image::https://user-images.githubusercontent.com/1413391/80360916-5f0b7800-8880-11ea-90e6-06bb051083af.png[]
 
 .Red Palette
 |===
 |Colour name | Red value | Green value | Blue value
-
-|White
-|248
-|248
-|248
-
-|Orange-brown 
-|200
-|88
-|48
-
-|Dark Red
-|176
-|40
-|40
-
-|Light Red
-| 224
-|112
-|112
-
-|Black
-|40
-|40
-|40
-
-|Light Silver
-|184
-|184
-|200
-
-|Dark Silver
-|120
-|120
-|136
+|Transparent|0|0|0
+|White|248|248|248
+|Orange-brown |200|88|48
+|Dark Red|176|40|40
+|Light Red| 224|112|112
+|Black|40|40|40
+|Light Silver|184|184|200
+|Dark Silver|120|120|136
 |==
 
 
