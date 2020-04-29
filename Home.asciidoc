@@ -18,5 +18,5 @@ The idea is to:
 
 === App development
 
-How the build process using maven works:  link:https://github.com/alttpj/MemeforceHunt/wiki/Introduction-to-Maven-and-Building-MemeforceHunt[Introduction-to-Maven-and-Building-MemeforceHunt]
+How the build process using maven works:  link:https://github.com/alttpj/MemeforceHunt/wiki/Introduction-to-Maven-and-Building-MemeforceHunt[Introduction to Maven and Building MemeforceHunt]
 
