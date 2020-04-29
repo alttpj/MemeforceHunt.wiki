@@ -11,6 +11,7 @@ link:General+Usage[General Usage]
 This is planned for the link:https://github.com/alttpj/MemeforceHunt/milestone/3[2.2.0 Release]. Be sure to watch that page and link:https://github.com/alttpj/MemeforceHunt/releases[the release page]!
 
 The idea is to:
+
   * include an editor with 16x16 pixel fields
   * user can swap between the three palettes
   * user can load and save sprites in various formats
